@@ -1,0 +1,10 @@
+allowBuilds:
+  esbuild: true
+  vue-demi: true
+permissions:
+  "@nuxtjs/seo":
+    skills: false
+  "@tanstack/charts":
+    skills: false
+  vue-router:
+    skills: false

@@ -1,0 +1,8 @@
+{
+  "recommendations": [
+    "bradlc.vscode-tailwindcss",
+    "biomejs.biome",
+    "vue.volar",
+    "nuxtr.nuxtr-vscode"
+  ]
+}
