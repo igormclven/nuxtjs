@@ -1,0 +1,269 @@
+{
+  "app": {
+    "name": "Nuxt Notes",
+    "description": "Full-stack starter with Nuxt 4 to manage notes."
+  },
+  "nav": {
+    "primary": "Main navigation",
+    "home": "Overview",
+    "notes": "Notes",
+    "docs": "Guide",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "common": {
+    "loading": "Loading…",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "create": "Create",
+    "back": "Back",
+    "close": "Close",
+    "confirm": "Confirm",
+    "retry": "Retry",
+    "viewAll": "View all",
+    "learnMore": "Learn more",
+    "all": "All"
+  },
+  "theme": {
+    "toggle": "Toggle theme",
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System"
+  },
+  "locale": {
+    "label": "Language",
+    "es": "Español",
+    "en": "English"
+  },
+  "home": {
+    "seoTitle": "Overview",
+    "seoDescription": "Nuxt Notes overview: note status, activity charts and quick links.",
+    "eyebrow": "Nuxt 4 starter · Nitro v3",
+    "title": "Clear notes, modern stack",
+    "subtitle": "A full-stack example with Nuxt UI, Pinia, Content, SEO, PWA, i18n and WebMCP. Use it as the base for your next project.",
+    "ctaPrimary": "Create a note",
+    "ctaSecondary": "Explore the guide",
+    "stats": {
+      "total": "Total notes",
+      "active": "Pending",
+      "completed": "Completed",
+      "rate": "Completion rate"
+    },
+    "charts": {
+      "title": "Your notes analytics",
+      "subtitle": "Computed in real time from your local data.",
+      "status": "Note status",
+      "statusSubtitle": "Completed versus pending",
+      "statusAria": "Donut chart with completed and pending notes",
+      "category": "Notes by category",
+      "categorySubtitle": "Current distribution",
+      "categoryAria": "Bar chart with notes per category",
+      "activity": "Last 7 days activity",
+      "activitySubtitle": "Notes created and completed per day",
+      "activityAria": "Area chart with notes created and completed over the last 7 days",
+      "created": "Created",
+      "completedSeries": "Completed",
+      "completed": "Completed",
+      "pending": "Pending",
+      "noData": "There is not enough data to display this chart yet."
+    },
+    "recent": {
+      "title": "Recent notes",
+      "empty": "No notes yet. Create your first one to see it here.",
+      "viewAll": "View all notes"
+    },
+    "stack": {
+      "title": "Included in the starter",
+      "subtitle": "Current technologies, integrated and production-ready.",
+      "ui": "Nuxt UI 4 + Tailwind 4",
+      "state": "Pinia 4 + local persistence",
+      "content": "Bilingual Nuxt Content 3",
+      "seo": "SEO, sitemap and OG images",
+      "pwa": "Installable, offline PWA",
+      "agent": "Experimental WebMCP"
+    }
+  },
+  "notes": {
+    "seoTitle": "Notes",
+    "seoDescription": "Manage your notes: create, edit, complete and filter. Data is stored in your browser.",
+    "title": "My notes",
+    "subtitle": "Create, organize and complete your notes. They are stored in this browser and synced with the demo API.",
+    "new": "New note",
+    "searchLabel": "Search notes",
+    "searchPlaceholder": "Search by title or content…",
+    "filters": "Note filters",
+    "filtersTitle": "Filter and sort",
+    "status": "Status",
+    "category": "Category",
+    "priority": "Priority",
+    "sort": "Sort by",
+    "statusAll": "All",
+    "statusActive": "Pending",
+    "statusCompleted": "Completed",
+    "allCategories": "All categories",
+    "allPriorities": "All priorities",
+    "sortRecent": "Newest first",
+    "sortOldest": "Oldest first",
+    "sortTitle": "Title (A–Z)",
+    "sortPriority": "Priority",
+    "clearFilters": "Clear filters",
+    "count": "Showing {shown} of {total} notes",
+    "empty": {
+      "title": "No matching notes",
+      "description": "Try changing the filters or create a new note.",
+      "noNotesTitle": "No notes yet",
+      "noNotesDescription": "Create your first note to get started."
+    },
+    "loading": "Loading notes…",
+    "loadError": "Notes could not be loaded.",
+    "card": {
+      "toggleComplete": "Mark “{title}” as completed",
+      "togglePending": "Mark “{title}” as pending",
+      "completed": "Completed",
+      "pending": "Pending",
+      "edit": "Edit note",
+      "delete": "Delete note",
+      "view": "View details",
+      "updated": "Updated {date}"
+    },
+    "categories": {
+      "work": "Work",
+      "personal": "Personal",
+      "ideas": "Ideas",
+      "study": "Study"
+    },
+    "priorities": {
+      "low": "Low",
+      "medium": "Medium",
+      "high": "High"
+    },
+    "form": {
+      "createTitle": "New note",
+      "editTitle": "Edit note",
+      "createDescription": "Fill in the fields to add a note to your list.",
+      "editDescription": "Update the content, category or priority of the note.",
+      "title": "Title",
+      "titlePlaceholder": "e.g. Prepare the Nuxt demo",
+      "body": "Content",
+      "bodyPlaceholder": "Write the note details…",
+      "category": "Category",
+      "priority": "Priority",
+      "completed": "Marked as completed",
+      "createSubmit": "Create note",
+      "editSubmit": "Save changes",
+      "cancel": "Cancel"
+    },
+    "validation": {
+      "titleMin": "Title must be at least 3 characters long.",
+      "titleMax": "Title must be at most 80 characters long.",
+      "bodyMax": "Content must be at most 2000 characters long.",
+      "category": "Select a valid category.",
+      "priority": "Select a valid priority."
+    },
+    "toasts": {
+      "created": "Note created",
+      "createdDescription": "“{title}” has been added to your notes.",
+      "updated": "Note updated",
+      "completed": "Note completed: “{title}”",
+      "reopened": "Note reopened: “{title}”",
+      "deleted": "Note deleted",
+      "deletedDescription": "“{title}” has been deleted.",
+      "reset": "Demo restored",
+      "resetDescription": "The sample notes have been restored.",
+      "errorTitle": "Something went wrong",
+      "errorDescription": "The action could not be completed. Please try again.",
+      "notFound": "The note does not exist or was deleted.",
+      "updatedDescription": "Changes to “{title}” have been saved."
+    },
+    "delete": {
+      "title": "Delete this note?",
+      "description": "“{title}” will be permanently deleted.",
+      "confirm": "Delete note"
+    },
+    "reset": {
+      "label": "Reset demo",
+      "title": "Restore the sample notes?",
+      "description": "Your current notes will be replaced by the sample notes.",
+      "confirm": "Reset demo"
+    },
+    "detail": {
+      "back": "Back to notes",
+      "created": "Created",
+      "updated": "Updated",
+      "completedAt": "Completed",
+      "status": "Status",
+      "notFoundTitle": "Note not found",
+      "notFoundDescription": "It may have been deleted or the link is not valid.",
+      "loading": "Loading note…",
+      "markCompleted": "Mark as completed",
+      "markPending": "Mark as pending"
+    },
+    "demoNotice": "Demo: notes live in the ephemeral API memory and in this browser's local storage. Do not use sensitive data."
+  },
+  "docs": {
+    "seoTitle": "Guide",
+    "seoDescription": "Nuxt Notes guide: starter architecture, customization, quality and deployment.",
+    "eyebrow": "Starter documentation",
+    "title": "Nuxt Notes guide",
+    "subtitle": "Learn how the starter is built and how to adapt it to your project.",
+    "breadcrumb": "Guide",
+    "toc": "On this page",
+    "previous": "Previous",
+    "next": "Next",
+    "backToGuide": "Back to the guide",
+    "read": "Read page",
+    "notFoundTitle": "Page not found",
+    "notFoundDescription": "This guide page does not exist in this language.",
+    "empty": "There are no pages in the guide yet."
+  },
+  "footer": {
+    "tagline": "Full-stack starter with Nuxt 4, Nuxt UI, Content, Pinia and Nitro v3.",
+    "demo": "Example project: data is for demo purposes and stored in your browser.",
+    "explore": "Explore",
+    "resources": "Resources",
+    "builtWith": "Built with Nuxt 4.7 · Nitro v3"
+  },
+  "pwa": {
+    "updateAvailable": "New version available",
+    "updateDescription": "Reload to use the latest version of Nuxt Notes.",
+    "reload": "Reload now",
+    "offlineReady": "Ready to work offline",
+    "offlineDescription": "There is no internet connection. You can keep viewing the notes saved on this device.",
+    "install": "Install app",
+    "dismiss": "Later",
+    "offlineTitle": "You are offline",
+    "backHome": "Back to home"
+  },
+  "errors": {
+    "404Title": "Page not found",
+    "404Description": "The page you are looking for does not exist or has moved.",
+    "500Title": "Something went wrong",
+    "500Description": "An unexpected error occurred. Please try again.",
+    "backHome": "Back to home",
+    "noteNotFound": "The note does not exist or was deleted.",
+    "validation": "The submitted data is not valid.",
+    "unknown": "An unexpected error occurred."
+  },
+  "agent": {
+    "tools": {
+      "createNote": "Create a new note with a title, content, category and priority. Use it when the user wants to jot something down.",
+      "updateNote": "Save the changes to the note being edited. Use it when the user asks to modify this note.",
+      "search": {
+        "description": "Search notes by text and status, category or priority filters. Returns a compact list.",
+        "query": "Text to search in title or content",
+        "status": "Status: all, active or completed",
+        "category": "Category: work, personal, ideas or study",
+        "priority": "Priority: low, medium or high"
+      },
+      "stats": {
+        "description": "Return a numeric summary of the notes: totals, pending, completed and breakdown by category and priority."
+      },
+      "toggle": {
+        "description": "Mark a note as completed or pending. Use it when the user asks to complete or reopen a note.",
+        "id": "Note identifier"
+      }
+    }
+  }
+}

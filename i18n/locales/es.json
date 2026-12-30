@@ -1,0 +1,269 @@
+{
+  "app": {
+    "name": "Nuxt Notes",
+    "description": "Starter full-stack con Nuxt 4 para gestionar notas."
+  },
+  "nav": {
+    "primary": "Navegación principal",
+    "home": "Resumen",
+    "notes": "Notas",
+    "docs": "Guía",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú"
+  },
+  "common": {
+    "loading": "Cargando…",
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "create": "Crear",
+    "back": "Volver",
+    "close": "Cerrar",
+    "confirm": "Confirmar",
+    "retry": "Reintentar",
+    "viewAll": "Ver todas",
+    "learnMore": "Saber más",
+    "all": "Todas"
+  },
+  "theme": {
+    "toggle": "Cambiar tema",
+    "light": "Claro",
+    "dark": "Oscuro",
+    "system": "Sistema"
+  },
+  "locale": {
+    "label": "Idioma",
+    "es": "Español",
+    "en": "English"
+  },
+  "home": {
+    "seoTitle": "Resumen",
+    "seoDescription": "Resumen de Nuxt Notes: estado de tus notas, gráficos de actividad y accesos rápidos.",
+    "eyebrow": "Starter Nuxt 4 · Nitro v3",
+    "title": "Notas claras, stack moderno",
+    "subtitle": "Un ejemplo full-stack con Nuxt UI, Pinia, Content, SEO, PWA, i18n y WebMCP. Úsalo como base para tu próximo proyecto.",
+    "ctaPrimary": "Crear una nota",
+    "ctaSecondary": "Explorar la guía",
+    "stats": {
+      "total": "Notas totales",
+      "active": "Pendientes",
+      "completed": "Completadas",
+      "rate": "Tasa de finalización"
+    },
+    "charts": {
+      "title": "Analítica de tus notas",
+      "subtitle": "Calculada en tiempo real a partir de tus datos locales.",
+      "status": "Estado de las notas",
+      "statusSubtitle": "Completadas frente a pendientes",
+      "statusAria": "Gráfico de dona con notas completadas y pendientes",
+      "category": "Notas por categoría",
+      "categorySubtitle": "Distribución actual",
+      "categoryAria": "Gráfico de barras con notas por categoría",
+      "activity": "Actividad de los últimos 7 días",
+      "activitySubtitle": "Notas creadas y completadas por día",
+      "activityAria": "Gráfico de área con notas creadas y completadas en los últimos 7 días",
+      "created": "Creadas",
+      "completedSeries": "Completadas",
+      "completed": "Completadas",
+      "pending": "Pendientes",
+      "noData": "Aún no hay datos suficientes para mostrar este gráfico."
+    },
+    "recent": {
+      "title": "Notas recientes",
+      "empty": "Todavía no hay notas. Crea la primera para verla aquí.",
+      "viewAll": "Ver todas las notas"
+    },
+    "stack": {
+      "title": "Incluido en el starter",
+      "subtitle": "Tecnologías actuales, integradas y listas para producción.",
+      "ui": "Nuxt UI 4 + Tailwind 4",
+      "state": "Pinia 4 + persistencia local",
+      "content": "Nuxt Content 3 bilingüe",
+      "seo": "SEO, sitemap y OG images",
+      "pwa": "PWA instalable y offline",
+      "agent": "WebMCP experimental"
+    }
+  },
+  "notes": {
+    "seoTitle": "Notas",
+    "seoDescription": "Gestiona tus notas: crea, edita, completa y filtra. Los datos se guardan en tu navegador.",
+    "title": "Mis notas",
+    "subtitle": "Crea, organiza y completa tus notas. Se guardan en este navegador y se sincronizan con la API de demo.",
+    "new": "Nueva nota",
+    "searchLabel": "Buscar notas",
+    "searchPlaceholder": "Buscar por título o contenido…",
+    "filters": "Filtros de notas",
+    "filtersTitle": "Filtrar y ordenar",
+    "status": "Estado",
+    "category": "Categoría",
+    "priority": "Prioridad",
+    "sort": "Ordenar por",
+    "statusAll": "Todas",
+    "statusActive": "Pendientes",
+    "statusCompleted": "Completadas",
+    "allCategories": "Todas las categorías",
+    "allPriorities": "Todas las prioridades",
+    "sortRecent": "Más recientes",
+    "sortOldest": "Más antiguas",
+    "sortTitle": "Título (A–Z)",
+    "sortPriority": "Prioridad",
+    "clearFilters": "Limpiar filtros",
+    "count": "Mostrando {shown} de {total} notas",
+    "empty": {
+      "title": "No hay notas que coincidan",
+      "description": "Prueba a cambiar los filtros o crea una nota nueva.",
+      "noNotesTitle": "Aún no tienes notas",
+      "noNotesDescription": "Crea tu primera nota para empezar."
+    },
+    "loading": "Cargando notas…",
+    "loadError": "No se pudieron cargar las notas.",
+    "card": {
+      "toggleComplete": "Marcar «{title}» como completada",
+      "togglePending": "Marcar «{title}» como pendiente",
+      "completed": "Completada",
+      "pending": "Pendiente",
+      "edit": "Editar nota",
+      "delete": "Eliminar nota",
+      "view": "Ver detalle",
+      "updated": "Actualizada {date}"
+    },
+    "categories": {
+      "work": "Trabajo",
+      "personal": "Personal",
+      "ideas": "Ideas",
+      "study": "Estudio"
+    },
+    "priorities": {
+      "low": "Baja",
+      "medium": "Media",
+      "high": "Alta"
+    },
+    "form": {
+      "createTitle": "Nueva nota",
+      "editTitle": "Editar nota",
+      "createDescription": "Rellena los campos para añadir una nota a tu lista.",
+      "editDescription": "Actualiza el contenido, la categoría o la prioridad de la nota.",
+      "title": "Título",
+      "titlePlaceholder": "Ej.: Preparar la demo de Nuxt",
+      "body": "Contenido",
+      "bodyPlaceholder": "Escribe los detalles de la nota…",
+      "category": "Categoría",
+      "priority": "Prioridad",
+      "completed": "Marcada como completada",
+      "createSubmit": "Crear nota",
+      "editSubmit": "Guardar cambios",
+      "cancel": "Cancelar"
+    },
+    "validation": {
+      "titleMin": "El título debe tener al menos 3 caracteres.",
+      "titleMax": "El título no puede superar los 80 caracteres.",
+      "bodyMax": "El contenido no puede superar los 2000 caracteres.",
+      "category": "Selecciona una categoría válida.",
+      "priority": "Selecciona una prioridad válida."
+    },
+    "toasts": {
+      "created": "Nota creada",
+      "createdDescription": "«{title}» se ha añadido a tus notas.",
+      "updated": "Nota actualizada",
+      "completed": "Nota completada: «{title}»",
+      "reopened": "Nota reabierta: «{title}»",
+      "deleted": "Nota eliminada",
+      "deletedDescription": "«{title}» se ha eliminado.",
+      "reset": "Demo restaurada",
+      "resetDescription": "Se han recuperado las notas de ejemplo.",
+      "errorTitle": "Algo salió mal",
+      "errorDescription": "No se pudo completar la acción. Inténtalo de nuevo.",
+      "notFound": "La nota no existe o fue eliminada.",
+      "updatedDescription": "Los cambios de «{title}» se han guardado."
+    },
+    "delete": {
+      "title": "¿Eliminar esta nota?",
+      "description": "«{title}» se eliminará de forma permanente.",
+      "confirm": "Eliminar nota"
+    },
+    "reset": {
+      "label": "Restaurar demo",
+      "title": "¿Restaurar las notas de ejemplo?",
+      "description": "Se reemplazarán tus notas actuales por las notas de ejemplo.",
+      "confirm": "Restaurar demo"
+    },
+    "detail": {
+      "back": "Volver a las notas",
+      "created": "Creada",
+      "updated": "Actualizada",
+      "completedAt": "Completada",
+      "status": "Estado",
+      "notFoundTitle": "Nota no encontrada",
+      "notFoundDescription": "Puede que se haya eliminado o que el enlace no sea válido.",
+      "loading": "Cargando nota…",
+      "markCompleted": "Marcar como completada",
+      "markPending": "Marcar como pendiente"
+    },
+    "demoNotice": "Demo: las notas viven en la memoria efímera de la API y en el almacenamiento local de este navegador. No uses datos sensibles."
+  },
+  "docs": {
+    "seoTitle": "Guía",
+    "seoDescription": "Guía de Nuxt Notes: arquitectura, personalización, calidad y despliegue del starter.",
+    "eyebrow": "Documentación del starter",
+    "title": "Guía de Nuxt Notes",
+    "subtitle": "Aprende cómo está construido el starter y cómo adaptarlo a tu proyecto.",
+    "breadcrumb": "Guía",
+    "toc": "En esta página",
+    "previous": "Anterior",
+    "next": "Siguiente",
+    "backToGuide": "Volver a la guía",
+    "read": "Leer página",
+    "notFoundTitle": "Página no encontrada",
+    "notFoundDescription": "La página de la guía no existe en este idioma.",
+    "empty": "Todavía no hay páginas en la guía."
+  },
+  "footer": {
+    "tagline": "Starter full-stack con Nuxt 4, Nuxt UI, Content, Pinia y Nitro v3.",
+    "demo": "Proyecto de ejemplo: los datos son de demostración y se guardan en tu navegador.",
+    "explore": "Explorar",
+    "resources": "Recursos",
+    "builtWith": "Construido con Nuxt 4.7 · Nitro v3"
+  },
+  "pwa": {
+    "updateAvailable": "Nueva versión disponible",
+    "updateDescription": "Recarga para usar la última versión de Nuxt Notes.",
+    "reload": "Actualizar ahora",
+    "offlineReady": "Listo para usar sin conexión",
+    "offlineDescription": "No hay conexión a internet. Puedes seguir viendo tus notas guardadas en este dispositivo.",
+    "install": "Instalar app",
+    "dismiss": "Más tarde",
+    "offlineTitle": "Sin conexión",
+    "backHome": "Volver al inicio"
+  },
+  "errors": {
+    "404Title": "Página no encontrada",
+    "404Description": "La página que buscas no existe o se ha movido.",
+    "500Title": "Algo salió mal",
+    "500Description": "Ha ocurrido un error inesperado. Inténtalo de nuevo.",
+    "backHome": "Volver al inicio",
+    "noteNotFound": "La nota no existe o fue eliminada.",
+    "validation": "Los datos enviados no son válidos.",
+    "unknown": "Ha ocurrido un error inesperado."
+  },
+  "agent": {
+    "tools": {
+      "createNote": "Crea una nota nueva con título, contenido, categoría y prioridad. Úsala cuando el usuario quiera apuntar algo.",
+      "updateNote": "Guarda los cambios de la nota que se está editando. Úsala cuando el usuario pida modificar esta nota.",
+      "search": {
+        "description": "Busca notas por texto y filtros de estado, categoría o prioridad. Devuelve una lista resumida.",
+        "query": "Texto a buscar en título o contenido",
+        "status": "Estado: all, active o completed",
+        "category": "Categoría: work, personal, ideas o study",
+        "priority": "Prioridad: low, medium o high"
+      },
+      "stats": {
+        "description": "Devuelve un resumen numérico de las notas: totales, pendientes, completadas y reparto por categoría y prioridad."
+      },
+      "toggle": {
+        "description": "Marca una nota como completada o pendiente. Úsala cuando el usuario pida completar o reabrir una nota.",
+        "id": "Identificador de la nota"
+      }
+    }
+  }
+}
